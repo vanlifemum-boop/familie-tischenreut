@@ -1,0 +1,36 @@
+/* General institutional links on first-person stories. */
+.offizielle-anlaufstellen {
+  box-sizing: border-box;
+  max-width: 43rem;
+  margin: clamp(1.5rem, 4vw, 2.75rem) auto;
+  width: calc(100% - 2rem);
+  padding: clamp(1rem, 3.5vw, 1.5rem);
+  border: 1px solid var(--line, #d9dce1);
+  border-radius: .75rem;
+  background: var(--paper, #fff);
+  color: var(--ink, #17181b);
+  line-height: 1.55;
+}
+.offizielle-anlaufstellen h2 {
+  margin: 0 0 .4rem;
+  font-size: clamp(1.18rem, 3vw, 1.4rem);
+}
+.offizielle-anlaufstellen p {
+  margin: 0;
+}
+.offizielle-anlaufstellen ul {
+  margin: .65rem 0 0;
+  padding-inline-start: 1.2rem;
+}
+.offizielle-anlaufstellen li + li {
+  margin-top: .35rem;
+}
+.offizielle-anlaufstellen a {
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+.offizielle-anlaufstellen a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
