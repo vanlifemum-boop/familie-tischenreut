@@ -1,5 +1,26 @@
 {
   "year": 2026,
-  "days": [],
-  "posts": []
+  "days": [
+    1
+  ],
+  "posts": [
+    {
+      "id": "tag-01-kindersicht",
+      "day": 1,
+      "series": "kindersicht",
+      "title": "Mama, heb meinen Platz auf. Auch wenn ich an Weihnachten noch fehle."
+    },
+    {
+      "id": "tag-01-geschichte",
+      "day": 1,
+      "series": "geschichte",
+      "title": "Bevor es Jugendämter gab, wurden Kinder bereits in Anstalten erzogen."
+    },
+    {
+      "id": "tag-01-rechte",
+      "day": 1,
+      "series": "rechte",
+      "title": "Ein Kind muss kein perfekter Gesprächspartner sein, um beteiligt zu werden."
+    }
+  ]
 }
