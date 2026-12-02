@@ -1,7 +1,8 @@
 {
   "year": 2026,
   "days": [
-    1
+    1,
+    2
   ],
   "posts": [
     {
@@ -21,6 +22,24 @@
       "day": 1,
       "series": "rechte",
       "title": "Ein Kind muss kein perfekter Gesprächspartner sein, um beteiligt zu werden."
+    },
+    {
+      "id": "tag-02-kindersicht",
+      "day": 2,
+      "series": "kindersicht",
+      "title": "Ich verstecke keinen verbotenen Gegenstand. Ich verstecke einen Brief an meine Mama."
+    },
+    {
+      "id": "tag-02-geschichte",
+      "day": 2,
+      "series": "geschichte",
+      "title": "1922 stand ein Recht des Kindes im Gesetz. Die entscheidende Frage blieb: Wer setzt es durch?"
+    },
+    {
+      "id": "tag-02-rechte",
+      "day": 2,
+      "series": "rechte",
+      "title": "Ein Hilfeplan soll erklären, wie Hilfe wirkt. Nicht nur, wo ein Kind untergebracht ist."
     }
   ]
 }
