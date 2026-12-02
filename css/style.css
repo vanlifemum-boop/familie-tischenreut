@@ -686,3 +686,10 @@ table.urteile-tabelle tr:hover td { background: var(--bg); }
 .artikel80-werbung .btn { white-space:normal; text-align:center; max-width:100%; }
 .artikel80-preis { font-size:1.15rem; }
 .artikel80-stand { color:var(--muted); font-size:.82rem; }
+
+/* Die Spendenlinks sind vorübergehend ausgeblendet. */
+li:has(> a[href$="spenden.html"]),
+a[href$="spenden.html"] { display: none !important; }
+
+li:has(> a[href*="gofundme.com"]),
+a[href*="gofundme.com"] { display: none !important; }
