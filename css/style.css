@@ -693,3 +693,19 @@ a[href$="spenden.html"] { display: none !important; }
 
 li:has(> a[href*="gofundme.com"]),
 a[href*="gofundme.com"] { display: none !important; }
+
+/* Localized editorial referral and topic guide */
+#artikel-80 { scroll-margin-top: 6rem; }
+.artikel80-empfehlung { padding: clamp(20px,4vw,36px); border: 1px solid var(--line); border-top: 4px solid #163b72; border-radius: var(--radius); background: var(--surface); margin: 30px auto; }
+.artikel80-empfehlung h2 { font-size: clamp(1.3rem,4vw,1.9rem); margin: 12px 0; overflow-wrap: anywhere; }
+.artikel80-empfehlung small { color: var(--muted); }
+.artikel80-empfehlung ul { padding-inline-start: 1.4rem; }
+.artikel80-empfehlung li { margin-block: .35rem; }
+.artikel80-erstgespraech { display: block; box-sizing: border-box; width: 100%; max-width: 32rem; margin: 1rem 0; padding: 1rem; border: 2px solid #163b72; border-radius: .75rem; background: #163b72; color: #fff; text-decoration: none; line-height: 1.4; }
+.artikel80-erstgespraech strong, .artikel80-erstgespraech span { display: block; }
+.artikel80-erstgespraech:hover { background: #0e2b55; color: #fff; text-decoration: underline; }
+.artikel80-erstgespraech:focus-visible { outline: 3px solid #163b72; outline-offset: 3px; }
+.gutachten-guide { max-width: 54rem; padding-block: 2rem; }
+.gutachten-guide h1, .gutachten-guide h2 { overflow-wrap: anywhere; }
+.gutachten-guide h1 { margin-block: 1.25rem .75rem; }
+.gutachten-guide section { margin-block: 1.5rem; }
