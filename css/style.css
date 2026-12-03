@@ -709,3 +709,24 @@ a[href*="gofundme.com"] { display: none !important; }
 .gutachten-guide h1, .gutachten-guide h2 { overflow-wrap: anywhere; }
 .gutachten-guide h1 { margin-block: 1.25rem .75rem; }
 .gutachten-guide section { margin-block: 1.5rem; }
+
+/* The whole card opens the dialler; make the call action look clickable. */
+.artikel80-erstgespraech > span {
+  display: inline-block;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin-top: .65rem;
+  padding: .6rem .85rem;
+  border: 1px solid #fff;
+  border-radius: .45rem;
+  background: #fff;
+  color: #163b72;
+  font-weight: 750;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+.artikel80-erstgespraech:is(:hover, :focus-visible) > span {
+  background: #e8f1ff;
+  color: #0e2b55;
+  text-decoration: underline;
+}
