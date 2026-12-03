@@ -25,7 +25,7 @@
     }
     return result;
   }
-  async function build({image, fontBytes, qrImage, title, body, extra = '', address = '', mode = 'duplex', monochrome = false, dedication = true}) {
+  async function build({image, imageFormat = 'png', fontBytes, qrImage, title, body, extra = '', address = '', mode = 'duplex', monochrome = false, dedication = true}) {
     if(!root.PostcardTextPolicy) throw new Error(t('Die Textprüfung konnte nicht geladen werden. Bitte lade die Seite erneut.'));
     root.PostcardTextPolicy.assertAllowed({title,body,extra,address});
     const lengthError=root.PostcardTextPolicy.lengthError(title,[body.trim(),extra.trim()].filter(Boolean).join('\n\n'));
@@ -41,7 +41,7 @@
         throw new Error(t('Das Zeichen „') + char + t('“ kann nicht gedruckt werden. Bitte ersetze es in deinem Text oder in der Adresse.'));
       }
     }
-    const picture = await pdf.embedPng(image);
+    const picture = await (imageFormat==='jpg' ? pdf.embedJpg(image) : pdf.embedPng(image));
     const qr = await pdf.embedPng(qrImage);
     const black = rgb(0,0,0), accent = monochrome ? black : rgb(.03,.25,.22);
     const text = [body.trim(), extra.trim()].filter(Boolean).join('\n\n');

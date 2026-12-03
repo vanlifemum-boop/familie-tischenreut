@@ -1,7 +1,8 @@
 (async function () {
   const t = key => globalThis.PostcardI18n?.t(key) ?? key;
   const el = id => document.getElementById(id);
-  const motifs = [{id:'rot',name:t('Weihnachtsrot und Gold')},{id:'eis',name:t('Eisblau und Silber')},{id:'fenster',name:t('Adventsfenster')},{id:'gruen',name:t('Weihnachtsgrün · fünf Jungen')},{id:'malen',name:t('Zum Ausmalen')}];
+  const motifs = [{id:'rot',name:t('Weihnachtsrot und Gold')},{id:'eis',name:t('Eisblau und Silber')},{id:'fenster',name:t('Adventsfenster')},{id:'gruen',name:t('Weihnachtsgrün · fünf Jungen')},{id:'blau-gold',ext:'jpg',name:t('Blau-Gold · Gemeinsam Stark')},{id:'krippe',ext:'jpg',name:t('Krippenspiel · Weihnachten ohne dein Kind?')},{id:'malen',name:t('Zum Ausmalen')}];
+  const motifAsset = id => '/postkartenaktion/generator/assets/'+id+'.'+(motifs.find(item=>item.id===id)?.ext || 'png');
   const tips = {glue:t('A4 hoch, einseitig und 100 %. Vorder- und Rückseite ausschneiden und zusammenkleben.'),duplex:t('A4 hoch, 100 %, beidseitig an der langen Kante wenden. Zuerst ein Probeblatt drucken.'),manual:t('A4 hoch und 100 %. Erst Seite 1 drucken, dasselbe Blatt passend einlegen, dann Seite 2. Die Einlegerichtung am Probeblatt prüfen.'),a6:t('A6 quer und 100 %. Bei Duplex zunächst kurze Kante wählen und testen. Für das vollständige Motiv ist randloser A6-Druck nötig.')};
   let recipients, texts;
   const cache = new Map();
@@ -35,7 +36,7 @@
   function update() {
     const text=selectedText();
     el('text-count').textContent=PostcardTextPolicy.wordCount(el('extra').value)+t(' / 70 Wörter · ')+el('extra').value.length+t(' / 550 Zeichen');
-    el('front-preview').src='/postkartenaktion/generator/assets/'+motif()+'.png';
+    el('front-preview').src=motifAsset(motif());
     const selectedMotif=motifs.find(item=>item.id===motif());
     el('front-preview').alt=t('Gewähltes Postkartenmotiv: ')+selectedMotif.name;
     el('selected-motif').textContent=selectedMotif.name;
@@ -65,7 +66,7 @@
     [recipients,texts]=await Promise.all(['recipients.json', globalThis.PostcardI18n?.lang && globalThis.PostcardI18n.lang!=='de' ? 'locales/'+globalThis.PostcardI18n.lang+'-texts.json' : 'texts.json'].map(name=>fetch('/postkartenaktion/generator/'+name+'?v=languages-20261127').then(r=>{if(!r.ok) throw new Error(t('Laden fehlgeschlagen'));return r.json();})));
     motifs.forEach((item,index)=>{
       const label=document.createElement('label');label.className='motif';
-      const img=document.createElement('img');img.src='/postkartenaktion/generator/assets/'+item.id+'.png';img.alt='';img.width=1491;img.height=1055;
+      const img=document.createElement('img');img.src=motifAsset(item.id);img.alt='';img.width=1491;img.height=1055;
       const line=document.createElement('span'),input=document.createElement('input');input.type='radio';input.name='motif';input.value=item.id;input.checked=index===0;
       input.setAttribute('form','card-form');
       line.append(input,document.createTextNode(item.name));label.append(img,line);el('motifs').append(label);
@@ -86,9 +87,9 @@
     if(!validateText()){el('card-form').reportValidity();return;}
     el('download').disabled=true;el('status').textContent=t('Deine PDF wird erstellt …');
     const selected=motif(),text=selectedText(),mode=el('print-mode').value;
-    const state={title:text.title,body:text.paragraphs.join('\n\n'),extra:el('extra').value,address:PostcardAddress.format(el('address').value,el('attention').value),mode,monochrome:selected==='malen',dedication:el('dedication').checked};
+    const state={imageFormat:motifs.find(item=>item.id===selected)?.ext || 'png',title:text.title,body:text.paragraphs.join('\n\n'),extra:el('extra').value,address:PostcardAddress.format(el('address').value,el('attention').value),mode,monochrome:selected==='malen',dedication:el('dedication').checked};
     try {
-      const [image,fontBytes,qrImage]=await Promise.all([bytes('/postkartenaktion/generator/assets/'+selected+'.png'),bytes('/postkartenaktion/generator/assets/Schrift.ttf'),bytes('/postkartenaktion/downloads/qr-postkartenaktion.png')]);
+      const [image,fontBytes,qrImage]=await Promise.all([bytes(motifAsset(selected)),bytes('/postkartenaktion/generator/assets/Schrift.ttf'),bytes('/postkartenaktion/downloads/qr-postkartenaktion.png')]);
       const result=await PostcardPDF.build({...state,image,fontBytes,qrImage});
       const url=URL.createObjectURL(new Blob([result],{type:'application/pdf'})),link=document.createElement('a');
       link.href=url;link.download='Kinderrechte-'+selected+'-'+mode+'.pdf';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
