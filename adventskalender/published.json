@@ -2,7 +2,8 @@
   "year": 2026,
   "days": [
     1,
-    2
+    2,
+    3
   ],
   "posts": [
     {
@@ -40,6 +41,24 @@
       "day": 2,
       "series": "rechte",
       "title": "Ein Hilfeplan soll erklären, wie Hilfe wirkt. Nicht nur, wo ein Kind untergebracht ist."
+    },
+    {
+      "id": "tag-03-kindersicht",
+      "day": 3,
+      "series": "kindersicht",
+      "title": "Im Wunschzettel habe ich alles durchgestrichen. Bis auf: nach Hause."
+    },
+    {
+      "id": "tag-03-geschichte",
+      "day": 3,
+      "series": "geschichte",
+      "title": "Ein Gericht ordnete an. Ein Amt organisierte. Das Kind musste damit leben."
+    },
+    {
+      "id": "tag-03-rechte",
+      "day": 3,
+      "series": "rechte",
+      "title": "Über uns wurde gesprochen. Aber wir waren nicht eingeladen. Das muss nachvollziehbar aufgeklärt werden."
     }
   ]
 }
