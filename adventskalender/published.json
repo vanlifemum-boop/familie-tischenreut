@@ -3,7 +3,8 @@
   "days": [
     1,
     2,
-    3
+    3,
+    4
   ],
   "posts": [
     {
@@ -59,6 +60,24 @@
       "day": 3,
       "series": "rechte",
       "title": "Über uns wurde gesprochen. Aber wir waren nicht eingeladen. Das muss nachvollziehbar aufgeklärt werden."
+    },
+    {
+      "id": "tag-04-kindersicht",
+      "day": 4,
+      "series": "kindersicht",
+      "title": "Ich übe mein „Mir geht’s gut“, bevor ich dich anrufe."
+    },
+    {
+      "id": "tag-04-geschichte",
+      "day": 4,
+      "series": "geschichte",
+      "title": "„Verwahrlosung“: Ein Wort konnte darüber entscheiden, ob ein Kind zu Hause blieb."
+    },
+    {
+      "id": "tag-04-rechte",
+      "day": 4,
+      "series": "rechte",
+      "title": "Was passiert, wenn gar keine Hilfeplanung stattfindet? Das Warten wird dadurch nicht zur Planung."
     }
   ]
 }
