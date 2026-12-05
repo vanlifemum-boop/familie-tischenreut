@@ -4,7 +4,8 @@
     1,
     2,
     3,
-    4
+    4,
+    5
   ],
   "posts": [
     {
@@ -78,6 +79,24 @@
       "day": 4,
       "series": "rechte",
       "title": "Was passiert, wenn gar keine Hilfeplanung stattfindet? Das Warten wird dadurch nicht zur Planung."
+    },
+    {
+      "id": "tag-05-kindersicht",
+      "day": 5,
+      "series": "kindersicht",
+      "title": "Für das Gespräch über mein Leben war kein Platz für mich."
+    },
+    {
+      "id": "tag-05-geschichte",
+      "day": 5,
+      "series": "geschichte",
+      "title": "Hamburg: Als Fürsorge begann, Kinder nach ihrem angeblichen „Erbwert“ zu sortieren."
+    },
+    {
+      "id": "tag-05-rechte",
+      "day": 5,
+      "series": "rechte",
+      "title": "„Irgendwann vielleicht nach Hause“ ist noch keine nachvollziehbare Rückkehrperspektive."
     }
   ]
 }
