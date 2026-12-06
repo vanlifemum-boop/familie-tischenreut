@@ -5,7 +5,8 @@
     2,
     3,
     4,
-    5
+    5,
+    6
   ],
   "posts": [
     {
@@ -97,6 +98,24 @@
       "day": 5,
       "series": "rechte",
       "title": "„Irgendwann vielleicht nach Hause“ ist noch keine nachvollziehbare Rückkehrperspektive."
+    },
+    {
+      "id": "tag-06-kindersicht",
+      "day": 6,
+      "series": "kindersicht",
+      "title": "Ich habe meine Schuhe schon angezogen. Aber unser Gespräch findet wieder nicht statt."
+    },
+    {
+      "id": "tag-06-geschichte",
+      "day": 6,
+      "series": "geschichte",
+      "title": "Bremen: Die Verfolgung begann nicht erst am Lagertor. Sie hatte einen Verwaltungsweg."
+    },
+    {
+      "id": "tag-06-rechte",
+      "day": 6,
+      "series": "rechte",
+      "title": "Eine Mutter hört nicht auf, Mutter zu sein, weil ihr Kind in einer Einrichtung lebt."
     }
   ]
 }
