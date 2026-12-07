@@ -6,7 +6,8 @@
     3,
     4,
     5,
-    6
+    6,
+    7
   ],
   "posts": [
     {
@@ -116,6 +117,24 @@
       "day": 6,
       "series": "rechte",
       "title": "Eine Mutter hört nicht auf, Mutter zu sein, weil ihr Kind in einer Einrichtung lebt."
+    },
+    {
+      "id": "tag-07-kindersicht",
+      "day": 7,
+      "series": "kindersicht",
+      "title": "Ich habe vergessen, wie du mich morgens weckst. Davor habe ich Angst."
+    },
+    {
+      "id": "tag-07-geschichte",
+      "day": 7,
+      "series": "geschichte",
+      "title": "„Asozial“ war keine Beschreibung eines Kindes. Es war ein Werkzeug seiner Ausgrenzung."
+    },
+    {
+      "id": "tag-07-rechte",
+      "day": 7,
+      "series": "rechte",
+      "title": "Familienkontakt ist keine Belohnung für angepasstes Verhalten."
     }
   ]
 }
