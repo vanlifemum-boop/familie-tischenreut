@@ -9,7 +9,8 @@
     6,
     7,
     8,
-    9
+    9,
+    10
   ],
   "posts": [
     {
@@ -173,6 +174,24 @@
       "day": 9,
       "series": "rechte",
       "title": "Geschwister gehören zur Geschichte eines Kindes. Ihre Beziehung darf nicht einfach aus dem Plan verschwinden."
+    },
+    {
+      "id": "tag-10-kindersicht",
+      "day": 10,
+      "series": "kindersicht",
+      "title": "Ich bin nicht still, weil ich nichts zu sagen habe. Ich bin still, weil ich Angst vor danach habe."
+    },
+    {
+      "id": "tag-10-geschichte",
+      "day": 10,
+      "series": "geschichte",
+      "title": "Polnische Kinder wurden geraubt, weil die Nationalsozialisten sie für „deutsch“ erklärten."
+    },
+    {
+      "id": "tag-10-rechte",
+      "day": 10,
+      "series": "rechte",
+      "title": "Eine Ombudsstelle auf einer Liste hilft noch keinem Kind, das sie nicht erreichen kann."
     }
   ]
 }
