@@ -10,7 +10,8 @@
     7,
     8,
     9,
-    10
+    10,
+    11
   ],
   "posts": [
     {
@@ -192,6 +193,24 @@
       "day": 10,
       "series": "rechte",
       "title": "Eine Ombudsstelle auf einer Liste hilft noch keinem Kind, das sie nicht erreichen kann."
+    },
+    {
+      "id": "tag-11-kindersicht",
+      "day": 11,
+      "series": "kindersicht",
+      "title": "Ich kenne die Adresse meiner Hilfe nicht. Aber ihr sagt, ich könnte mich beschweren."
+    },
+    {
+      "id": "tag-11-geschichte",
+      "day": 11,
+      "series": "geschichte",
+      "title": "Blonde Haare waren nicht die ganze Geschichte. Die Auswahl folgte rassistischen Prüfungen."
+    },
+    {
+      "id": "tag-11-rechte",
+      "day": 11,
+      "series": "rechte",
+      "title": "Wenn die Einrichtung selbst das Problem ist, braucht das Kind einen Weg nach draußen."
     }
   ]
 }
