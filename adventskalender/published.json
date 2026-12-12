@@ -11,7 +11,8 @@
     8,
     9,
     10,
-    11
+    11,
+    12
   ],
   "posts": [
     {
@@ -211,6 +212,24 @@
       "day": 11,
       "series": "rechte",
       "title": "Wenn die Einrichtung selbst das Problem ist, braucht das Kind einen Weg nach draußen."
+    },
+    {
+      "id": "tag-12-kindersicht",
+      "day": 12,
+      "series": "kindersicht",
+      "title": "Mein Bruder weiß nicht mehr, welchen Witz wir immer gemacht haben."
+    },
+    {
+      "id": "tag-12-geschichte",
+      "day": 12,
+      "series": "geschichte",
+      "title": "Ein neuer Name konnte helfen, ein geraubtes Kind verschwinden zu lassen."
+    },
+    {
+      "id": "tag-12-rechte",
+      "day": 12,
+      "series": "rechte",
+      "title": "Heimaufsicht muss prüfen können, wie der Alltag tatsächlich aussieht."
     }
   ]
 }
