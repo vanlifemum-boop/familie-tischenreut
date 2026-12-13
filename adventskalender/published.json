@@ -12,7 +12,8 @@
     9,
     10,
     11,
-    12
+    12,
+    13
   ],
   "posts": [
     {
@@ -230,6 +231,24 @@
       "day": 12,
       "series": "rechte",
       "title": "Heimaufsicht muss prüfen können, wie der Alltag tatsächlich aussieht."
+    },
+    {
+      "id": "tag-13-kindersicht",
+      "day": 13,
+      "series": "kindersicht",
+      "title": "Mama, ich habe deine Stimme leiser in Erinnerung, als ich möchte."
+    },
+    {
+      "id": "tag-13-geschichte",
+      "day": 13,
+      "series": "geschichte",
+      "title": "Alodia wurde zu Alice. Hinter dem neuen Namen stand ein geraubtes Leben."
+    },
+    {
+      "id": "tag-13-rechte",
+      "day": 13,
+      "series": "rechte",
+      "title": "Das Kind ist nicht zu jung, nur weil seine Antwort unbequem sein könnte."
     }
   ]
 }
