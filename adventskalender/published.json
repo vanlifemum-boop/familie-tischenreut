@@ -14,7 +14,8 @@
     11,
     12,
     13,
-    14
+    14,
+    15
   ],
   "posts": [
     {
@@ -268,6 +269,24 @@
       "day": 14,
       "series": "rechte",
       "title": "Wer eine Akte nicht kennt, kann ihre Darstellung kaum gezielt überprüfen."
+    },
+    {
+      "id": "tag-15-kindersicht",
+      "day": 15,
+      "series": "kindersicht",
+      "title": "Für euch ist es der nächste Termin. Für mich ist es noch eine Woche ohne Mama."
+    },
+    {
+      "id": "tag-15-geschichte",
+      "day": 15,
+      "series": "geschichte",
+      "title": "Auch Jugendämter waren beteiligt. Diese Geschichte lässt sich nicht auf die SS allein abschieben."
+    },
+    {
+      "id": "tag-15-rechte",
+      "day": 15,
+      "series": "rechte",
+      "title": "„Das wurde so entschieden“ erklärt noch nicht, warum in ein Familienleben eingegriffen wird."
     }
   ]
 }
