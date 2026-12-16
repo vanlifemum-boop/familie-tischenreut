@@ -15,7 +15,8 @@
     12,
     13,
     14,
-    15
+    15,
+    16
   ],
   "posts": [
     {
@@ -287,6 +288,24 @@
       "day": 15,
       "series": "rechte",
       "title": "„Das wurde so entschieden“ erklärt noch nicht, warum in ein Familienleben eingegriffen wird."
+    },
+    {
+      "id": "tag-16-kindersicht",
+      "day": 16,
+      "series": "kindersicht",
+      "title": "Ich esse das Plätzchen ganz langsam. Es schmeckt fast nach früher."
+    },
+    {
+      "id": "tag-16-geschichte",
+      "day": 16,
+      "series": "geschichte",
+      "title": "Wie viele Kinder wurden geraubt? Eine ehrliche Geschichte verschweigt auch die Unsicherheit nicht."
+    },
+    {
+      "id": "tag-16-rechte",
+      "day": 16,
+      "series": "rechte",
+      "title": "Bevor eine Familie getrennt wird, muss die Frage nach weniger eingreifender Hilfe beantwortet werden."
     }
   ]
 }
