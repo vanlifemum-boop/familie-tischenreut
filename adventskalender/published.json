@@ -16,7 +16,8 @@
     13,
     14,
     15,
-    16
+    16,
+    17
   ],
   "posts": [
     {
@@ -306,6 +307,24 @@
       "day": 16,
       "series": "rechte",
       "title": "Bevor eine Familie getrennt wird, muss die Frage nach weniger eingreifender Hilfe beantwortet werden."
+    },
+    {
+      "id": "tag-17-kindersicht",
+      "day": 17,
+      "series": "kindersicht",
+      "title": "Ich habe etwas für dich gebastelt. Ich weiß nur nicht, ob ich sehe, wie du es auspackst."
+    },
+    {
+      "id": "tag-17-geschichte",
+      "day": 17,
+      "series": "geschichte",
+      "title": "Nach 1945 mussten Familien beweisen, was ihnen genommen worden war: dass sie zusammengehörten."
+    },
+    {
+      "id": "tag-17-rechte",
+      "day": 17,
+      "series": "rechte",
+      "title": "Eine Inobhutnahme ist eine Schutzmaßnahme mit gesetzlichen Voraussetzungen. Kein rechtsfreier Zustand."
     }
   ]
 }
