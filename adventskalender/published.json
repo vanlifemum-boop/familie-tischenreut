@@ -17,7 +17,8 @@
     14,
     15,
     16,
-    17
+    17,
+    18
   ],
   "posts": [
     {
@@ -325,6 +326,24 @@
       "day": 17,
       "series": "rechte",
       "title": "Eine Inobhutnahme ist eine Schutzmaßnahme mit gesetzlichen Voraussetzungen. Kein rechtsfreier Zustand."
+    },
+    {
+      "id": "tag-18-kindersicht",
+      "day": 18,
+      "series": "kindersicht",
+      "title": "Ich habe Angst, dass mein Zuhause weiterlebt und ich darin immer kleiner werde."
+    },
+    {
+      "id": "tag-18-geschichte",
+      "day": 18,
+      "series": "geschichte",
+      "title": "1945 endete die NS-Herrschaft. Autoritäre Heimerziehung endete damit nicht automatisch."
+    },
+    {
+      "id": "tag-18-rechte",
+      "day": 18,
+      "series": "rechte",
+      "title": "„Zu deinem Schutz“ beantwortet noch nicht, ob ein Kind seiner Freiheit beraubt werden darf."
     }
   ]
 }
