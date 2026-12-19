@@ -18,7 +18,8 @@
     15,
     16,
     17,
-    18
+    18,
+    19
   ],
   "posts": [
     {
@@ -344,6 +345,24 @@
       "day": 18,
       "series": "rechte",
       "title": "„Zu deinem Schutz“ beantwortet noch nicht, ob ein Kind seiner Freiheit beraubt werden darf."
+    },
+    {
+      "id": "tag-19-kindersicht",
+      "day": 19,
+      "series": "kindersicht",
+      "title": "Wenn ihr über meine Zukunft sprecht, denke ich an heute Abend."
+    },
+    {
+      "id": "tag-19-geschichte",
+      "day": 19,
+      "series": "geschichte",
+      "title": "„Freiwillig“ konnte auf dem Papier stehen. Wie frei war die Entscheidung tatsächlich?"
+    },
+    {
+      "id": "tag-19-rechte",
+      "day": 19,
+      "series": "rechte",
+      "title": "Die UN-Kritik an Deutschland ist konkret. Wir müssen sie genauso konkret verwenden."
     }
   ]
 }
