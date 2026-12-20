@@ -19,7 +19,8 @@
     16,
     17,
     18,
-    19
+    19,
+    20
   ],
   "posts": [
     {
@@ -363,6 +364,24 @@
       "day": 19,
       "series": "rechte",
       "title": "Die UN-Kritik an Deutschland ist konkret. Wir müssen sie genauso konkret verwenden."
+    },
+    {
+      "id": "tag-20-kindersicht",
+      "day": 20,
+      "series": "kindersicht",
+      "title": "Ich möchte dir erzählen, was wehgetan hat. Ohne dich dabei beschützen zu müssen."
+    },
+    {
+      "id": "tag-20-geschichte",
+      "day": 20,
+      "series": "geschichte",
+      "title": "Wer kontrollierte die Heime? Zu lange war gerade diese Frage unzureichend beantwortet."
+    },
+    {
+      "id": "tag-20-rechte",
+      "day": 20,
+      "series": "rechte",
+      "title": "Kutzner gegen Deutschland: Der Staat muss sich fragen lassen, ob Trennung wirklich erforderlich war."
     }
   ]
 }
