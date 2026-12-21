@@ -20,7 +20,8 @@
     17,
     18,
     19,
-    20
+    20,
+    21
   ],
   "posts": [
     {
@@ -382,6 +383,24 @@
       "day": 20,
       "series": "rechte",
       "title": "Kutzner gegen Deutschland: Der Staat muss sich fragen lassen, ob Trennung wirklich erforderlich war."
+    },
+    {
+      "id": "tag-21-kindersicht",
+      "day": 21,
+      "series": "kindersicht",
+      "title": "Ich möchte nicht, dass fremde Menschen mein Gesicht kennen, bevor sie mir zugehört haben."
+    },
+    {
+      "id": "tag-21-geschichte",
+      "day": 21,
+      "series": "geschichte",
+      "title": "Torgau: In der DDR wurde Umerziehung hinter verschlossenen Türen durchgesetzt."
+    },
+    {
+      "id": "tag-21-rechte",
+      "day": 21,
+      "series": "rechte",
+      "title": "Haase gegen Deutschland: Zeit kann Familienbindungen verändern, bevor ein Fehler korrigiert wird."
     }
   ]
 }
