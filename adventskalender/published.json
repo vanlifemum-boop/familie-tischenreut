@@ -21,7 +21,8 @@
     18,
     19,
     20,
-    21
+    21,
+    22
   ],
   "posts": [
     {
@@ -401,6 +402,24 @@
       "day": 21,
       "series": "rechte",
       "title": "Haase gegen Deutschland: Zeit kann Familienbindungen verändern, bevor ein Fehler korrigiert wird."
+    },
+    {
+      "id": "tag-22-kindersicht",
+      "day": 22,
+      "series": "kindersicht",
+      "title": "Noch zwei Nächte. Ich traue mich nicht mehr zu fragen, ob ich komme."
+    },
+    {
+      "id": "tag-22-geschichte",
+      "day": 22,
+      "series": "geschichte",
+      "title": "Sie waren längst erwachsen, als sie öffentlich darum kämpfen mussten, dass ihr Kinderleid anerkannt wird."
+    },
+    {
+      "id": "tag-22-rechte",
+      "day": 22,
+      "series": "rechte",
+      "title": "Eine Ergänzungspflegschaft ist kein Name für unbegrenzte Entscheidungsgewalt."
     }
   ]
 }
