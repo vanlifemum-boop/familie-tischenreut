@@ -22,7 +22,8 @@
     19,
     20,
     21,
-    22
+    22,
+    23
   ],
   "posts": [
     {
@@ -420,6 +421,24 @@
       "day": 22,
       "series": "rechte",
       "title": "Eine Ergänzungspflegschaft ist kein Name für unbegrenzte Entscheidungsgewalt."
+    },
+    {
+      "id": "tag-23-kindersicht",
+      "day": 23,
+      "series": "kindersicht",
+      "title": "Morgen ist Weihnachten. Ich habe deinen Brief unter mein Kissen gelegt."
+    },
+    {
+      "id": "tag-23-geschichte",
+      "day": 23,
+      "series": "geschichte",
+      "title": "1990/91 wurde das Recht neu ausgerichtet. Aber ein neues Gesetz verändert keinen Alltag von allein."
+    },
+    {
+      "id": "tag-23-rechte",
+      "day": 23,
+      "series": "rechte",
+      "title": "Ein falscher Satz wird nicht dadurch wahr, dass er in der nächsten Akte wieder auftaucht."
     }
   ]
 }
