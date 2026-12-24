@@ -23,7 +23,8 @@
     20,
     21,
     22,
-    23
+    23,
+    24
   ],
   "posts": [
     {
@@ -439,6 +440,24 @@
       "day": 23,
       "series": "rechte",
       "title": "Ein falscher Satz wird nicht dadurch wahr, dass er in der nächsten Akte wieder auftaucht."
+    },
+    {
+      "id": "tag-24-kindersicht",
+      "day": 24,
+      "series": "kindersicht",
+      "title": "Mama, heute fehlt mir kein Geschenk. Heute fehlst du."
+    },
+    {
+      "id": "tag-24-geschichte",
+      "day": 24,
+      "series": "geschichte",
+      "title": "2022 musste der UN-Kinderrechtsausschuss Deutschland an die wirksame Beteiligung von Kindern erinnern."
+    },
+    {
+      "id": "tag-24-rechte",
+      "day": 24,
+      "series": "rechte",
+      "title": "Nach dem letzten Adventstürchen darf das Recht des Kindes nicht wieder zugemacht werden."
     }
   ]
 }
